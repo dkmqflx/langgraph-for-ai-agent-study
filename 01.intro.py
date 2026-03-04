@@ -13,7 +13,7 @@ from google import genai
 client = genai.Client()
 
 response = client.models.generate_content(
-    model="gemini-3-flash-preview",
+    model="gemini-2.0-flash",
     contents="랭체인과 랭그래프를 비교하여 설명해주세요.",
 )
 
